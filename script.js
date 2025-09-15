@@ -12,12 +12,15 @@ if (Percentage > 80 && Percentage < 100){
 }
 else if(Percentage > 70 && Percentage < 80){
     alert("You got B Grade")
+    alert("Congratulations")
 }
 else if(Percentage > 60 && Percentage < 70){
     alert("You got C Grade")
+    alert("Congratulations")
 }
 else if (Percentage > 50 && Percentage < 60){
     alert("You got D Grade")
+    alert("You can do better")
 }
 else if (Percentage < 50){
     alert("You are fail")
