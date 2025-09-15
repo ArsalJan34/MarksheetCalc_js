@@ -8,15 +8,19 @@ Total_marks = 500;
 Percentage = (Obtained_marks / Total_marks)*100;
 if (Percentage > 80 && Percentage < 100){
     alert("You got A Grade")
+    alert("Congratulations")
 }
 else if(Percentage > 70 && Percentage < 80){
     alert("You got B Grade")
+    alert("Congratulations")
 }
 else if(Percentage > 60 && Percentage < 70){
     alert("You got C Grade")
+    alert("Congratulations")
 }
 else if (Percentage > 50 && Percentage < 60){
     alert("You got D Grade")
+    alert("You can do better")
 }
 else if (Percentage < 50){
     alert("You are fail")
@@ -29,4 +33,5 @@ else if(Percentage < 0){
 }
 else{
     alert("Enter marks again")
+
 }
